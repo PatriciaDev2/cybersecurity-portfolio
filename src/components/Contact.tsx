@@ -20,7 +20,7 @@ export default function Contact() {
       <div className="flex flex-wrap justify-center gap-6 mt-10">
 
         <a
-          href="https://github.com/YOURUSERNAME"
+          href="https://github.com"
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-3 border border-gray-700 rounded-xl hover:border-cyan-400 hover:text-cyan-400 transition"
@@ -30,7 +30,7 @@ export default function Contact() {
 
 
         <a
-          href="https://linkedin.com/in/YOURUSERNAME"
+          href="https://www.linkedin.com/in/patricia-jimenez-a561aa422/"
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-3 border border-gray-700 rounded-xl hover:border-cyan-400 hover:text-cyan-400 transition"
@@ -40,7 +40,7 @@ export default function Contact() {
 
 
         <a
-          href="mailto:YOUR_EMAIL@gmail.com"
+          href="mailto:patriciajimenez.dev@outlook.com"
           className="px-6 py-3 border border-gray-700 rounded-xl hover:border-cyan-400 hover:text-cyan-400 transition"
         >
           Email
