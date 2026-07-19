@@ -20,7 +20,7 @@ export default function Contact() {
       <div className="flex flex-wrap justify-center gap-6 mt-10">
 
         <a
-          href="https://github.com"
+          href="https://github.com/PatriciaDev2"
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-3 border border-gray-700 rounded-xl hover:border-cyan-400 hover:text-cyan-400 transition"
