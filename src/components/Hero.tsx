@@ -39,7 +39,7 @@ export default function Hero() {
 
 
           <a
-            href="/resume.pdf"
+            href="/Patricia_Jimenez_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-cyan-400 px-8 py-3 rounded-xl hover:bg-cyan-400 hover:text-black transition"
