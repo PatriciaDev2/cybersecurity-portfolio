@@ -40,7 +40,7 @@ export default function SecurityLab() {
 
           <div
             key={lab.title}
-            className="bg-gray-950 border border-gray-800 rounded-2xl p-8 hover:border-cyan-400 transition"
+            className="bg-gray-950 border border-gray-800 rounded-2xl p-8 hover:border-pink-400 transition"
           >
 
             <h3 className="text-xl font-bold mb-4">
@@ -53,7 +53,7 @@ export default function SecurityLab() {
             </p>
 
 
-            <p className="text-cyan-400 text-sm">
+            <p className="text-pink-400 text-sm">
               {lab.tools}
             </p>
 

@@ -23,6 +23,53 @@ body {
 }
 
 ::selection {
-  background: #22d3ee;
+  background: #f472b6;
   color: black;
+}
+.hero-glow {
+  text-shadow: 0 0 45px rgba(244, 114, 182, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+
+/* Portfolio rose theme */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+}
+.hero-glow {
+  text-shadow: 0 0 50px rgba(244,114,182,0.25);
+}
+.hero-enter {
+  animation: roseEntrance 0.85s ease-out both;
+}
+@keyframes roseEntrance {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.portfolio-card {
+  background: linear-gradient(145deg,#151217,#0d0c0f);
+  border: 1px solid #38232f;
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+.portfolio-card:hover {
+  border-color: #f472b6;
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(244,114,182,0.08);
+}
+::selection {
+  background: #f472b6;
+  color: black;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

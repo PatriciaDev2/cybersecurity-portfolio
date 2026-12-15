@@ -7,9 +7,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Patricia Jimenez | Junior Cybersecurity Analyst",
+  title: "Patricia Jimenez | AI & Software Developer",
   description:
-    "Cybersecurity portfolio showcasing security projects, software development, Python tools, and technical skills.",
+    "Patricia Jimenez — Software development, artificial intelligence, cybersecurity, and independent technical projects.",
 };
 
 export default function RootLayout({
